@@ -2,7 +2,7 @@
 
 ## Blink LEDs
 
-[ICP-1 - Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-1/ICP-1.ino) 
+[ICP-1 - Source Code](https://github.com/Sang-Ly/TCP-1-and-Bonus/blob/master/TCP%201) 
 
 [ICP-1 - Bonus - Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-1-Bonus/ICP-1-Bonus.ino) 
 
