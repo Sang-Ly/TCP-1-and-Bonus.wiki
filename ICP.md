@@ -4,7 +4,7 @@
 
 [ICP-1 - Source Code](https://github.com/Sang-Ly/TCP-1-and-Bonus/blob/master/TCP%201) 
 
-[ICP-1 - Bonus - Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-1-Bonus/ICP-1-Bonus.ino) 
+[ICP-1 - Bonus - Source Code](https://github.com/Sang-Ly/TCP-1-and-Bonus/blob/master/TCP%201%20Bonus) 
 
 [Video - ICP - 1](https://www.youtube.com/watch?v=gDPKqqIxit0&feature=youtu.be) 
 
